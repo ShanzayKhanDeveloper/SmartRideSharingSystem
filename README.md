@@ -1,6 +1,6 @@
-# 🚕 Smart Ride-Sharing System - CT-260 OOP (CCP)
+# 🚕 Smart Ride-Sharing System 
 
-A fully interactive, console-based ride-sharing platform simulator built in C++ for **CT-260 Object Oriented Programming - Complex Computing Problem (CCP)**.
+A fully interactive, console-based ride-sharing platform simulator built in C++.
 
 No data is hardcoded. Every driver, rider, vehicle and ride is created from real-time user input through the interactive menu.
 
